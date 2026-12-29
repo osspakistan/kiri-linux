@@ -49,7 +49,7 @@ Kiri sits between the two. Open, type, press `F5`, close. If you did not save yo
 | GNOME Text Editor | Simple editing, already installed | Kiri adds folders, Git, a terminal and previews |
 | [Kiri for macOS](https://github.com/ErikHellman/kiri) | The original, with far more file types | It runs on macOS only |
 
-This project started as a question: can an app made for macOS be rebuilt for Linux? [The story is here.](https://alwaisy.dev/blog/i-ported-kiri-to-linux/)
+This project started as a question: can an app made for macOS be rebuilt for Linux? [The story is here.](https://alwaisy.dev/blog/ported-kiri-to-linux/)
 
 ## A look around
 
