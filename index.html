@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kiri</title></head>
+<body>
+<header data-tauri-drag-region>
+  <button class="glass icon" data-do="sidebar" title="Sidebar (Ctrl+B)">◧</button>
+  <div id="tabs" class="glass"></div>
+  <button class="glass icon" data-do="new" title="New note (Ctrl+N)">+</button>
+  <span class="grow" data-tauri-drag-region></span>
+  <span id="branch"></span>
+  <button class="glass icon" data-do="run" title="Run this file (F5)">▶</button>
+  <button class="glass icon" data-do="terminal" title="Terminal (Ctrl+`)">&gt;_</button>
+  <button id="split" class="glass icon" data-do="split" title="Split (Ctrl+\)">◫</button>
+  <div id="mode" class="glass seg" hidden></div>
+  <button id="save" class="glass" data-do="save" title="Save (Ctrl+S)">⤓</button>
+  <button class="glass icon" data-do="palette" title="Command palette (Ctrl+K)">☰</button>
+</header>
+<main>
+  <aside id="side" class="panel" hidden><div class="shead"><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M1 3.5A1.5 1.5 0 0 1 2.5 2H6l1.5 2h6A1.5 1.5 0 0 1 15 5.500v7a1.5 1.5 0 0 1-1.500 1.500h-11A1.500 1.500 0 0 1 1 12.500z"/></svg> <span id="folder"></span></div><div id="tree"></div></aside>
+  <div id="views"></div>
+</main>
+<div id="termbar" title="Drag to resize" hidden></div>
+<div id="term" class="panel" hidden></div>
+<div id="over" hidden></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

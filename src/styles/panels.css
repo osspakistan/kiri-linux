@@ -1,0 +1,13 @@
+#views{gap:0}
+#views>.panel+.panel{margin-left:10px}
+#views>.panel+.panel::before{content:""}
+#views{position:relative}
+#views>.panel+.panel{margin-left:12px}
+#views.dragging iframe{pointer-events:none}
+#views:has(.panel+.panel){cursor:col-resize}
+#views>.panel{cursor:auto}
+iframe{flex:1;width:100%;min-height:0;border:0;background:#fff}
+.field{background:var(--surface-2);border-radius:99px;padding:5px 14px;user-select:text;-webkit-user-select:text}
+#termbar{height:10px;flex:none;cursor:row-resize}
+#term{flex:none;padding:8px 6px 4px 14px}
+.xterm{height:100%;user-select:text;-webkit-user-select:text}

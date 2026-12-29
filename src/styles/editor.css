@@ -1,0 +1,24 @@
+/* editor */
+.cm-editor{flex:1;min-height:0;font-size:calc(13px*var(--zoom));user-select:text;-webkit-user-select:text}
+.cm-editor.cm-focused{outline:0}
+.cm-scroller{line-height:1.6!important}
+.cm-content{padding:14px 0 48px!important;caret-color:var(--focus)}
+.cm-cursor{border-left:2px solid var(--focus)!important}
+.cm-gutters{background:var(--surface)!important;color:var(--gutter)!important;border:0!important;padding-left:8px}
+.cm-activeLine{background:color-mix(in srgb,var(--current-line) 70%,transparent)!important}
+.cm-activeLineGutter{background:var(--current-line)!important;color:var(--fg)!important}
+.cm-selectionBackground,.cm-editor ::selection{background:var(--selection)!important}
+.cm-selectionMatch,.cm-searchMatch{background:color-mix(in srgb,var(--accent) 30%,transparent)!important;border-radius:3px}
+.cm-searchMatch-selected{outline:2px solid var(--focus)}
+.cm-matchingBracket{background:var(--accent-soft)!important;outline:1px solid var(--accent)}
+.cm-panels{background:var(--surface-2)!important;color:var(--fg)!important;border-color:var(--line)!important;font-family:Nunito,sans-serif}
+.cm-panel.cm-search{padding:8px 12px!important}
+.cm-textfield{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:99px!important;padding:3px 10px!important}
+.cm-button{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:8px!important;color:var(--fg)}
+.cm-changes{width:4px}.chg-add,.chg-mod{width:3px;height:100%;background:var(--ok)}.chg-mod{background:var(--accent)}
+.chg-del{width:0;height:0;border-left:5px solid var(--danger);border-top:4px solid transparent;border-bottom:4px solid transparent;margin-top:-4px}
+.cm-blame .who{width:190px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding-right:10px;font:600 11px/1.9 Nunito,sans-serif}
+
+footer{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:3px 6px;white-space:nowrap;color:var(--fg-muted);z-index:250;max-width:96%;overflow:hidden}
+footer button{padding:2px 10px;border-radius:99px}
+footer button:first-child{background:var(--accent-soft);color:var(--accent-ink);font-weight:800}

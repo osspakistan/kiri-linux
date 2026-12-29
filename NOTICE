@@ -1,0 +1,7 @@
+This project is an unofficial Linux port of Kiri by Erik Hellman
+(https://github.com/ErikHellman/kiri), Copyright (c) 2026 Hellman Software AB,
+licensed under MIT or Apache-2.0. The design, the colour themes, the icon and the
+behaviour of many features come from Kiri. The code here is a rewrite in Rust and
+TypeScript. It is not made or supported by the authors of Kiri.
+
+The Nunito font is licensed under the SIL Open Font License 1.1 (public/fonts/OFL.txt).

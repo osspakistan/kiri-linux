@@ -1,0 +1,13 @@
+@font-face{font-family:Nunito;font-weight:400;src:url(/fonts/Nunito-400.ttf)}
+@font-face{font-family:Nunito;font-weight:600;src:url(/fonts/Nunito-600.ttf)}
+@font-face{font-family:Nunito;font-weight:700;src:url(/fonts/Nunito-700.ttf)}
+@font-face{font-family:Nunito;font-weight:800;src:url(/fonts/Nunito-800.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden}
+body{display:flex;flex-direction:column;padding:0 10px 10px;background:var(--canvas);color:var(--fg);font:600 13px Nunito,system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+button,input{font:inherit;color:inherit;border:0;background:none;outline:0}
+button{cursor:pointer}
+button:active{transform:scale(.96)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.mono,.cm-scroller,td,.trow{font-family:var(--code)!important;font-weight:400}

@@ -1,0 +1,15 @@
+{
+  "name": "kiri-linux",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "build": "tsc --noEmit && vite build", "tauri": "tauri" },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6", "@codemirror/commands": "^6", "@codemirror/language": "^6", "@codemirror/language-data": "^6",
+    "@codemirror/lang-markdown": "^6", "@codemirror/search": "^6", "@codemirror/state": "^6", "@codemirror/view": "^6",
+    "@codemirror/merge": "^6", "@lezer/highlight": "^1",
+    "@tauri-apps/api": "^2", "@tauri-apps/plugin-dialog": "^2", "@tauri-apps/plugin-opener": "^2",
+    "codemirror": "^6", "@xterm/xterm": "^5", "@xterm/addon-fit": "^0.10", "@xterm/addon-web-links": "^0.11"
+  },
+  "devDependencies": { "@tauri-apps/cli": "^2", "typescript": "^5", "vite": "^6" }
+}

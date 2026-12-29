@@ -1,0 +1,11 @@
+# JavaScript
+node_modules/
+/dist/
+
+# Rust and generated Tauri files
+/src-tauri/target/
+/src-tauri/gen/
+
+# Builds
+/.cache/
+/dist-app/
