@@ -56,7 +56,7 @@ Needs [Rust](https://rustup.rs), Node 22 or newer and the [Tauri packages for Li
 
 ```sh
 npm ci
-npx tauri dev        # run while you work
+npm run build && npx tauri dev   # run it from source
 scripts/build.sh     # release AppImage, built in Docker
 ```
 
